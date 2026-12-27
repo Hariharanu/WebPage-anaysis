@@ -1,0 +1,4 @@
+beautifulsoup4>=4.12,<5
+ollama>=0.4,<1
+requests>=2.31,<3
+streamlit>=1.36,<2
